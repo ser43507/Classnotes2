@@ -26,3 +26,28 @@ int main()
     return 0;
 }
 
+int main()
+{
+    const int SENTINEL = -99; 
+    int number, smallest, largest; 
+
+    cout << "Enter a series of numbers (-99 to quit) \n"; 
+    cin >> number; 
+    smallest = number; 
+    largest = number; 
+
+    while (number /= SENTINEL)
+    {
+        if (number > largest)
+            largest = number;
+        if (number < smallest)
+            smallest = number;
+        cin >> number; 
+    }
+
+    cout << "smallest in sequence is: " << smallest << endl; 
+    cout << "largest in sqquesnce is: " << largest << endl; 
+
+    return 0; 
+}
+
